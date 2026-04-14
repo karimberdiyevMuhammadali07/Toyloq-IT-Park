@@ -29,7 +29,7 @@ const App = () => {
    mt-10'>Рисовать <FaPaintBrush className='  -mt-5' /></button>
 </header>
 <div className="pa  backdrop-blur-xs ">
- <div className="logooo    text-white  backdrop-blur-xs  rounded-4xl w-70 pl-6 border-amber-600 border-2 h-auto ml-170 mt-80 ">
+ <div className="logooo fgh    text-white  backdrop-blur-xs  rounded-4xl w-70 pl-6 border-amber-600 border-2 h-auto ml-170 mt-80 ">
   < ImWindows />
   </div> 
 </div>
